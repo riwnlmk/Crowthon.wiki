@@ -15,17 +15,17 @@ Optionally, we may need a text editor, and other software according to the needs
 
 ## Environment variables
 
-The variables mentioned below are required to deploy `Ciraag`. These variables must be assigned, otherwise the bot will not function as intended.
+The variables mentioned below are required to deploy `Ciraag`. These variables must be assigned, otherwise the bot will not function as intended. Here's an example `.env` to take as reference alongside short description.
 
 ```shell
-api_id=
-api_hash=
-string_session=
+api_id=00000000000000
+api_hash=06fsgjj79
+string_session=hjsdhsdhhjds=
 command_handler=.
-ciraag_gallery=
-bot_token=
-assistant_bot_username=
-owner_id=
+ciraag_gallery=-10098588595095
+bot_token=499494:HSDHSHDsfdfdsd
+assistant_bot_username=@asyourwish_bot
+owner_id=7589595
 ```
 
 ### api_id and api_hash (string)
