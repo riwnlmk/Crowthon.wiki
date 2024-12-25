@@ -14,4 +14,14 @@ A powerful multi-featured userbot on Telegram.
 
 ## How to deploy
 
-- 1 - Meet requirements
+### 1 - Meet requirements
+
+Regardless of your operating system, you need to make sure you meet requirements for `ciraag` to run!
+
+- [Prerequisites](https://github.com/iniridwanul/Ciraag/wiki/Prerequisites)
+
+### 2 - Deploy
+
+- Deploy on Linux
+- Deploy on Windows
+ 
