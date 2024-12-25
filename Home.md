@@ -22,6 +22,10 @@ Regardless of your operating system, you need to make sure you meet requirements
 
 ### 2 - Deploy
 
-- Deploy on Linux
-- Deploy on Windows
+- [Deploy on Linux](https://github.com/iniridwanul/Ciraag/wiki/Deploy#-deploy-on-linux)
+- [Deploy on Windows](https://github.com/iniridwanul/Ciraag/wiki/Deploy#-deploy-on-windows)
+
+## Contribution
+
+Feel free to discuss, contribute or just chat with the whole community. We are waiting for you. Let's embark on a new adventure altogether!
  
