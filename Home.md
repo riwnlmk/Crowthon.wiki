@@ -1,5 +1,3 @@
-# Welcome to the Ciraag wiki!
-
 <p align="center">
 <a href="https://github.com/iniridwanul/Ciraag"><img src="https://raw.githubusercontent.com/iniridwanul/Ciraag/refs/heads/master/assets/ciraag.png" height="128" width="128" alt="Ciraag"/></a>
 </p>
